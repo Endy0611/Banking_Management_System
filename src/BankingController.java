@@ -64,6 +64,9 @@ public class BankingController {
     }
 
     public void accountCreateInfo(String accountType){
+        if (accountCount > 2) {
+            System.out.println("You can not add more account!");
+        }
         System.out.println(BLUE  + "-".repeat(43));
         System.out.println("|" + " ".repeat(10) + "Input Account Information" + " ".repeat(6) + "|" );
         System.out.println("-".repeat(43) + RESET);
@@ -424,9 +427,32 @@ public class BankingController {
 
     }
 
-    public void deleteAccount() {
-
-    }
+//    public void deleteAccount() {
+//        if (accountCount == 0) {
+//            System.out.println(RED + "[!] You don't have account yet!" + RESET);
+//            pressEnterToContinue();
+//            return;
+//        }
+//        System.out.println(BLUE + "-".repeat(43));
+//        System.out.println("|" + " ".repeat(10) + "Delete Account  " + " ".repeat(14) + "|" );
+//        System.out.println("-".repeat(43) + RESET);
+//        System.out.println("1. Checking Account");
+//        System.out.println("2. Saving Account");
+//        System.out.println("3. Back");
+//        System.out.println(BLUE + "-".repeat(43) + RESET);
+//        System.out.println("=> Option: ");
+//        String option = scanner.nextLine();
+//
+//        switch (option) {
+//            case "1" :
+//                for (int i = 1; i < accountCount; i++) {
+//                    accounts[i].displayAccountInfo();
+//                    System.out.println();
+//                }
+//                break;
+//            case "2" :
+//        }
+//    }
 
     public void displayCreateAccount() {
         System.out.println(BLUE +"-".repeat(43));

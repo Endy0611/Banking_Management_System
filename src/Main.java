@@ -23,6 +23,7 @@ public class Main {
                    case "2" -> bankingController.depositMoney();
                    case "3" -> bankingController.withdrawMoney();
                    case "4" -> bankingController.transferMoney();
+
                    case "6" -> bankingController.displayAccountInfoMenu();
                 }
             } else {
